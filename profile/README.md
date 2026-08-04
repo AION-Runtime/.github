@@ -1,4 +1,4 @@
-# 🧠 AION-Runtime
+#  AION-Runtime
 
 **The AI Operating System & World Model Runtime for long-horizon autonomous agents.**
 
@@ -17,6 +17,6 @@ AION-Runtime provides the infrastructure to build agents that remember, reason, 
 | [aion-benchmarks](https://github.com/AION-Runtime/aion-benchmarks) | Performance benchmarks |
 | [docs](https://github.com/AION-Runtime/docs) | Documentation & ADRs |
 
-## 📄 License
+##  License
 
 Apache 2.0
